@@ -7,7 +7,7 @@ Epic Cash - Wiki
 
 ### Basics
 
-- Getting Started
+- [Getting Started](https://github.com/EpicCash/documentation/wiki/Getting-started)
   - Installation
   - Running the node
   - Running the wallet
