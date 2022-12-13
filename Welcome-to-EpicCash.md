@@ -1,5 +1,4 @@
-![epic-wiki-logo](https://user-images.githubusercontent.com/68653689/207419421-e40d115d-9fb5-46eb-8962-2189084b0102.png)
-
+![epic-wiki-logo](https://user-images.githubusercontent.com/68653689/207421176-56eab33e-f5c7-442a-87c4-1862c67b574f.png)
 
 # Epic Cash
 
