@@ -3,7 +3,7 @@
 Epic Cash - Wiki
 =====================
 
-### About Epic
+### About Epic Cash
 
 - [Home](https://github.com/EpicCash/documentation/wiki)
 - [Main features](https://github.com/EpicCash/documentation/wiki/Main-features)
