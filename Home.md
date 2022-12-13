@@ -29,3 +29,17 @@ Epic Cash is an in-progress implementation of the MimbleWimble protocol. Epic Ca
 
 More details about Epic Cash can be found on our [Whitepaper](https://epic.tech/whitepaper/).
 
+# Our community
+
+Social Media:
+- [Twitter](https://twitter.com/EpicCashTech)
+- [Discord](https://discord.com/invite/ZjnC6bh)
+- [Reddit](https://www.reddit.com/r/epiccash)
+- [Epic Cash Forum](https://forum.epic.tech/)
+- [Youtube](https://www.youtube.com/channel/UCv0Rl4GBkSUgBFCx2MK8vpw)
+
+Telegram:
+- [Epic Cash](https://t.me/EpicCash)
+- [Mining](https://t.me/EpicMiners)
+- [Announcements](https://t.me/EpicCashAnn)
+- [Trading](https://t.me/EpicCashTrading)
