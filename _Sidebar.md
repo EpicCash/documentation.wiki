@@ -3,21 +3,24 @@
 Epic Cash - Wiki
 =====================
 
+### About Epic
+
 - [Home](https://github.com/EpicCash/documentation/wiki)
+- [Main feature]()
 
 ### Basics
 
 - [Getting Started](https://github.com/EpicCash/documentation/wiki/Getting-started)
-  - Installation
-  - Running the node
-  - Running the wallet
-  - Mining
-- Building the projects
-  - Linux
-  - Windows
-  - macOS
+  - [Installation]()
+  - [Running the node]()
+  - [Running the wallet]()
+  - [Mining]()
+- [Building the projects]()
+  - [Linux]()
+  - [Windows]()
+  - [macOS]()
 
 ### Contributing
-  - Code style guide
-  - Code reviews and audit
-  - Code structure
+- [Code style guide]()
+- [Code reviews and audit]()
+- [Code structure]()
