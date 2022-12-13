@@ -12,3 +12,5 @@ Epic Cash is an in-progress implementation of the MimbleWimble protocol. Epic Ca
 - Relatively fast block time: one minute.
 - Transaction fees are based on the number of Outputs created/destroyed and total transaction size.
 - Smooth curve for difficulty adjustments.
+
+More details about Epic Cash can be found on our [Whitepaper](https://epic.tech/whitepaper/).
