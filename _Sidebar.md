@@ -1,1 +1,1 @@
-[[[https://epic.tech/img/epic-cash-logo.png|alt="EpicCash Logo"|height=210px]]](https://epic.tech/)
+[[[https://epic.tech/img/epic-cash-logo.png|alt="EpicCash Logo"|width=210px]]](https://epic.tech/)
