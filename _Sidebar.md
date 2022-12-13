@@ -6,7 +6,7 @@ Epic Cash - Wiki
 ### About Epic
 
 - [Home](https://github.com/EpicCash/documentation/wiki)
-- [Main features]()
+- [Main features](https://github.com/EpicCash/documentation/wiki/Main-features)
 
 ### Basics
 
