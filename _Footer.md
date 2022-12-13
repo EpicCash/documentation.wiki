@@ -1,1 +1,1 @@
-http://www.epic.tech | [@EpicCashTech](https://twitter.com/EpicCashTech) | [t.me/EpicCash](t.me/EpicCash)
+[Home page](http://www.epic.tech) | [Twitter - @EpicCashTech](https://twitter.com/EpicCashTech) | [EpicCash Telegram](t.me/EpicCash)
