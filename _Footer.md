@@ -1,1 +1,1 @@
-Footer test
+http://www.epic.tech | [@EpicCashTech](https://twitter.com/EpicCashTech) | t.me/EpicCash
