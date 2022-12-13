@@ -11,8 +11,13 @@ Epic Cash - Wiki
   - Installation
   - Running the node
   - Running the wallet
-  - Minning
+  - Mining
 - Building the projects
   - Linux
   - Windows
   - macOS
+
+### Contributing
+  - Code style guide
+  - Code reviews and audit
+  - Code structure
