@@ -33,7 +33,10 @@ The Epic Cash blockchain protects the privacy of individuals and their transacti
 
 ## Fungibility
 
-Fungibility is the property of a set of goods or assets that ensures the individual units of that set are of equal value and are interchangeable.
+Fungibility is the property of a set of goods or assets that ensures the individual units of that set are of equal value and are interchangeable. It is what differentiates the earliest forms of currency from their preceding systems of barter. Without confidence in the fungibility of money, that money rapidly loses its utility. 
 
+Epic is one of the few cryptocurrencies that avoids this problem entirely due to the strong privacy features. By removing the link between identity and ownership, and the relationship between transacting parties, Epic can never be affiliated to a person or an activity. As such, the value of Epic remains independent of its users and provides high degrees of privacy and security that cannot be easily manipulated by malicious actors in criminal, financial, or political arenas.
 
+## Scalability
 
+Epic Cash is a MimbleWimble blockchain implementation that yields advances in scalability as a result of space efficient design that sheds redundant transaction data. The Cut-Through functionality responsible for this assures that the blockchain grows more space efficient over time unlike most cryptocurrencies, including Bitcoin, and that new nodes can be created with minimal investments in memory and computing power. By remaining space efficient, it capacitates a widely dispersed network and fosters decentralization. Furthermore, while each Bitcoin node must store the entire chain, Epic Cash nodes are able to contribute to network security based on a small subset of blocks.
