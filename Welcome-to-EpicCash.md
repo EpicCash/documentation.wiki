@@ -1,3 +1,6 @@
+![epic-wiki-logo](https://user-images.githubusercontent.com/68653689/207419421-e40d115d-9fb5-46eb-8962-2189084b0102.png)
+
+
 # Epic Cash
 
 Epic Cash is an in-progress implementation of the MimbleWimble protocol. Epic Cash redefined new core characteristics of this new privacy focused blockchain forked from Grin, following constitutes a first set of choices:
