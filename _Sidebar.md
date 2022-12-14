@@ -13,7 +13,7 @@ Epic Cash - Wiki
 - [Getting Started](https://github.com/EpicCash/documentation/wiki/Getting-started)
   - [Running the server](https://github.com/EpicCash/documentation/wiki/Running-the-server)
   - [Running the wallet](https://github.com/EpicCash/documentation/wiki/Running-the-wallet)
-  - [Basic wallet operations](Basic wallet operations)
+  - [Basic wallet operations](https://github.com/EpicCash/documentation/wiki/Basic-wallet-operations)
   - [Mining](https://github.com/EpicCash/documentation/wiki/Mining)
 - [Building the projects]()
   - [Linux]()
