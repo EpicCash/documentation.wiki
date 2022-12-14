@@ -1,0 +1,1 @@
+[Mining](https://github.com/EpicCash/documentation/wiki/Basic-wallet-operations)
