@@ -51,7 +51,7 @@ rustc --version
 The output should be something like this:
 
 ```
-rustc 1.56.0 (xxxxx)
+rustc 1.60.0 (xxxxx)
 ```
 
 # Building the projects
