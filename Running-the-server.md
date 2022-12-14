@@ -36,7 +36,7 @@ If you are running the epic server for the first time, it will use its [default 
 
 If you executed the epic server in Text-User-Interface mode (TUI), you should see a screen like this:
 
-![image](https://user-images.githubusercontent.com/68653689/207711633-79aaeaff-66ec-4382-9d0c-bbdf759016de.png)
+![image](https://user-images.githubusercontent.com/68653689/207712551-f97aa7a2-f618-4826-935a-ee02c4c4d485.png)
 
 :tada: With the server running you can move to configure your wallet :tada: 
 
