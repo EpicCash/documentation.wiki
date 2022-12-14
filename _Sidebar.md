@@ -11,10 +11,10 @@ Epic Cash - Wiki
 ### Basics
 
 - [Getting Started](https://github.com/EpicCash/documentation/wiki/Getting-started)
-  - [Running the node]()
-  - [Running the wallet]()
-  - [Basic wallet operations]()
-  - [Mining]()
+  - [Running the server](https://github.com/EpicCash/documentation/wiki/Running-the-server)
+  - [Running the wallet](https://github.com/EpicCash/documentation/wiki/Running-the-wallet)
+  - [Basic wallet operations](Basic wallet operations)
+  - [Mining](https://github.com/EpicCash/documentation/wiki/Mining)
 - [Building the projects]()
   - [Linux]()
   - [Windows]()
