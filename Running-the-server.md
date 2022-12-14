@@ -1,1 +1,65 @@
-# asd
+# About the Epic server
+
+The epic server is a node in the network that validates, propagates, and sometimes produces new blocks (for the latter, you need a miner), which is basically a collection of processed transactions. In this section, we explain how to install and setup your epic server.
+
+# Installation
+
+## Linux
+
+### Requirements
+
+Before installing the epic server or other components (wallet, miner), we need to install the libRandomX dependency. The following steps explain how to install this dependency:
+
+1. Download the latest version of the librandomx package [here](https://epic.tech/downloads/).
+2. In the terminal, navigate to the directory where you downloaded the .deb file and execute the following command changing the argument <your-librandomX.deb> to the name of your downloaded file:
+
+```bash
+sudo dpkg -i <your-librandomX.deb>
+```
+
+### Configuring the foundation.json
+
+```
+sudo mkdir -p /usr/share/epic/ && sudo cp ./foundation.json /usr/share/epic/foundation.json
+```
+
+
+# Running the Epic Server
+
+After you finished the installation, you can run it by executing the following command in the terminal:
+
+```
+./epic
+```
+
+If you are running the epic server for the first time, it will use its [default configuration](https://github.com/EpicCash/epic/blob/3.0.0/doc/running.org#epic_config_default). If you want to save all epic server data in a custom directory check the section [Configuring a Custom Directory.](https://github.com/EpicCash/epic/blob/3.0.0/doc/running.org#epic_config_custom)
+
+If you executed the epic server in Text-User-Interface mode (TUI), you should see a screen like this:
+
+![image](https://user-images.githubusercontent.com/68653689/207711633-79aaeaff-66ec-4382-9d0c-bbdf759016de.png)
+
+:tada: With the server running you can move to configure your wallet :tada: 
+
+
+# Addendum
+
+More information on how to customize your Epic server
+
+## Configuring your Epic server
+
+By default, the epic server keeps all of its configuration files and data in the ~~/.epic~ directory under your user home. The main server configuration file can be found in the file ~~/.epic/main/epic-server.toml~. This file is fully documented and contains many configuration options for your Epic server. Leaving these values at their defaults should work for most people who simply want to run a node.
+
+#### Configuring a Custom Directory
+
+You can also keep Epic’s data and configuration files in a custom directory. In the terminal, navigate to the directory in which you want Epic to store its files and run:
+
+```
+epic server config
+```
+
+This will create an `epic-server.toml` file in the current directory that is configured to place its data files in the same directory. The epic command will always check the current directory for an ~epic-server.toml~ file, and if one is found it will use it instead of ~~/.epic/main/epic-server.toml~. Therefore, we always have to navigate to the custom directory before running the epic server.
+
+
+
+
+
