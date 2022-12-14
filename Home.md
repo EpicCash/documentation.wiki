@@ -14,7 +14,7 @@ the three principal functions of money:
 | Medium of Exchange | :heavy_check_mark: | :x:                | :heavy_check_mark: |
 | Unit of Account    | :heavy_check_mark: | :x:                | :heavy_check_mark: |
 
-# What is Epic Cash Project
+# What is the Epic Cash Project
 
 Epic Cash is an in-progress implementation of the MimbleWimble protocol. Epic Cash redefined new core characteristics of this new privacy-focused blockchain forked from Grin, following constitute the first set of choices:
 
