@@ -14,6 +14,7 @@ Epic Cash - Wiki
   - [Installation]()
   - [Running the node]()
   - [Running the wallet]()
+  - [Basic wallet operations]()
   - [Mining]()
 - [Building the projects]()
   - [Linux]()
