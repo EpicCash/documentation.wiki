@@ -7,6 +7,7 @@ It's divided into two basic sections:
 ## Getting started :bulb:
 
 By the end of this section, you should have the basic knowledge of how to run Epic Cash and its different binaries functions.
+
 Here are the basic topics:
 
 - [Running the server](https://github.com/EpicCash/documentation/wiki/Running-the-server)
@@ -16,7 +17,8 @@ Here are the basic topics:
 
 ## Building the projects :toolbox:
 
-By the end of this section, you should be able to have the minimum requirements for building the projects directly from their repositories
+By the end of this section, you should be able to have the minimum requirements for building the projects directly from their repositories.
+
 This section is divided by OS:
 
 - [Linux](https://github.com/EpicCash/documentation/wiki/Linux)
