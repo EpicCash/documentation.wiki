@@ -8,17 +8,21 @@ Epic Cash - Wiki
 - [Home](https://github.com/EpicCash/documentation/wiki)
 - [Main features](https://github.com/EpicCash/documentation/wiki/Main-features)
 
+---
+
 ### [Basics]()
 
-- Getting Started
-  - [Running the server](https://github.com/EpicCash/documentation/wiki/Running-the-server)
-  - [Running the wallet](https://github.com/EpicCash/documentation/wiki/Running-the-wallet)
-  - [Basic wallet operations](https://github.com/EpicCash/documentation/wiki/Basic-wallet-operations)
-  - [Mining](https://github.com/EpicCash/documentation/wiki/Mining)
-- Building the projects
-  - [Linux](https://github.com/EpicCash/documentation/wiki/Linux)
-  - [Windows](https://github.com/EpicCash/documentation/wiki/Windows)
-  - [macOS](https://github.com/EpicCash/documentation/wiki/macOS)
+#### Getting Started
+- [Running the server](https://github.com/EpicCash/documentation/wiki/Running-the-server)
+- [Running the wallet](https://github.com/EpicCash/documentation/wiki/Running-the-wallet)
+- [Basic wallet operations](https://github.com/EpicCash/documentation/wiki/Basic-wallet-operations)
+- [Mining](https://github.com/EpicCash/documentation/wiki/Mining)
+#### Building the projects
+- [Linux](https://github.com/EpicCash/documentation/wiki/Linux)
+- [Windows](https://github.com/EpicCash/documentation/wiki/Windows)
+- [macOS](https://github.com/EpicCash/documentation/wiki/macOS)
+
+---
 
 ### Contributing
 - [Code style guide](https://github.com/EpicCash/documentation/wiki/Code-style-guide)
