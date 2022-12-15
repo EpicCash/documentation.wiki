@@ -8,14 +8,14 @@ Epic Cash - Wiki
 - [Home](https://github.com/EpicCash/documentation/wiki)
 - [Main features](https://github.com/EpicCash/documentation/wiki/Main-features)
 
-### Basics
+### [Basics]()
 
-- [Getting Started](https://github.com/EpicCash/documentation/wiki/Getting-started)
+- Getting Started
   - [Running the server](https://github.com/EpicCash/documentation/wiki/Running-the-server)
   - [Running the wallet](https://github.com/EpicCash/documentation/wiki/Running-the-wallet)
   - [Basic wallet operations](https://github.com/EpicCash/documentation/wiki/Basic-wallet-operations)
   - [Mining](https://github.com/EpicCash/documentation/wiki/Mining)
-- [Building the projects](https://github.com/EpicCash/documentation/wiki/Building-the-projects)
+- Building the projects
   - [Linux](https://github.com/EpicCash/documentation/wiki/Linux)
   - [Windows](https://github.com/EpicCash/documentation/wiki/Windows)
   - [macOS](https://github.com/EpicCash/documentation/wiki/macOS)
