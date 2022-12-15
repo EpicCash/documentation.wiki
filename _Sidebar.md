@@ -28,6 +28,6 @@ Epic Cash - Wiki
 
 ### [Contributing](https://github.com/EpicCash/documentation/wiki/Contributing)
 
-- [Code style guide](https://github.com/EpicCash/documentation/wiki/Code-style-guide)
+- [Guidelines and code style](https://github.com/EpicCash/documentation/wiki/Guidelines-and-code-style)
 - [Code reviews and audit](https://github.com/EpicCash/documentation/wiki/Code-reviews-and-audit)
 - [Code structure](https://github.com/EpicCash/documentation/wiki/Code-structure)
