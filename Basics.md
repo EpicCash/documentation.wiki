@@ -1,4 +1,4 @@
-![epic-banner-wiki-getting-started](https://user-images.githubusercontent.com/68653689/207699141-8debe583-2bad-4e88-a5ed-c79c0d4939bb.png)
+![epic-logo-subtittle-basics](https://user-images.githubusercontent.com/68653689/207945398-15c72af5-3872-4cf1-a8cc-0419bb64f8c6.png)
 
 This section will guide you through the process of:
 - Downloading and installing the binaries
