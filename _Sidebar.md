@@ -9,7 +9,7 @@ Epic Cash - Wiki
 
 ---
 
-### [Basics]()
+### [Basics](https://github.com/EpicCash/documentation/wiki/Basics)
 
 #### Getting Started
 
