@@ -16,31 +16,39 @@ List of files tracked in `git` and some files you'll create when you use epic.
 After checking out epic, building and using, these are the folders you'll have:
 
 - `api`\
- Code for ApiEndpoints accessible over REST.
+    Code for ApiEndpoints accessible over REST.
 - `chain`\
- The blockchain implementation. Accepts a block (see pipe.rs) and adds it to the chain, or reject it.
+    The blockchain implementation. Accepts a block (see pipe.rs) and adds it to the chain, or reject it.
 - `config`\
- Code for handling configuration.
+    Code for handling configuration.
 - `core`\
- All core types: Hash, Block, Input, Output, and how to serialize them. Core mining algorithm, and more.
+    All core types: Hash, Block, Input, Output, and how to serialize them. Core mining algorithm, and more.
+- `debian`\
+    Tools to build our .deb packages
 - `doc`\
- All documentation.
-- `servers`\
- Many parts (adapters, lib, miner, seed, server, sync, types) that the `epic` server needs, including mining server.
+    All documentation.
+- `etc`\
+    Docker files and others shell helpers
+- `features`\
+    Feature files for cucumber tests
 - `keychain`\
- Code for working safely with keys and doing blinding.
+    Code for working safely with keys and doing blinding.
 - `p2p`\
- All peer to peer connection and protocol-related logic (handshake, block propagation, etc.).
+    All peer to peer connection and protocol-related logic (handshake, block propagation, etc.).
 - `pool`\
- Code for the transaction pool implementation.
+    Code for the transaction pool implementation.
+- `servers`\
+    Many parts (adapters, lib, miner, seed, server, sync, types) that the `epic` server needs, including mining server.
 - `src`\
-  Code for the `epic` binary.
+    Code for the `epic` binary.
 - `store`\
-  Data store - Epic uses a near-zero-cost Rust wrapper around LMDB, key-value embedded data store.
+    Data store - Epic uses a near-zero-cost Rust wrapper around LMDB, key-value embedded data store.
 - `target`\
-  Where the epic binary ends up, after the compile and build process finishes.
+    Where the epic binary ends up, after the compile and build process finishes.
+- `tests`\
+    Cumcumber tests
 - `util`\
-  Low-level rust utilities.
+    Low-level rust utilities.
 
 # [Epic Wallet](https://github.com/EpicCash/epic-wallet) code structure
 
