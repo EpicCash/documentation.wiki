@@ -17,9 +17,9 @@ The path `.epic` is created at the execution of the Epic Cash binaries, they hav
 
 - `chain_data`\
     Files related to the chain, and a database with the blockchain blocks and related information
-- `tor`\ 
+- `tor`\
     Tor wallet connection.
-- `wallet_data`\ 
+- `wallet_data`\
     Files related to the wallet and a database storing your "outputs", that once confirmed and matured, can be spent with the [`epic wallet send`] command.
 
 # [Epic server](https://github.com/EpicCash/epic) code structure
