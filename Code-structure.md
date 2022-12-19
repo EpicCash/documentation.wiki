@@ -11,6 +11,17 @@ List of files tracked in `git` and some files you'll create when you use epic.
 - README - The first document you should read, with pointers to find more detail.
 - rustfmt.toml - configuration file for rustfmt. Required before contributing _new_ code
 
+## .epic structure
+
+The path `.epic` is created at the execution of the Epic Cash binaries, they have the following structure:
+
+- `chain_data`\
+    Files related to the chain, and a database with the blockchain blocks and related information
+- `tor`\ 
+    Tor wallet connection.
+- `wallet_data`\ 
+    Files related to the wallet and a database storing your "outputs", that once confirmed and matured, can be spent with the [`epic wallet send`] command.
+
 # [Epic server](https://github.com/EpicCash/epic) code structure
 
 After checking out epic, building and using, these are the folders you'll have:
@@ -24,13 +35,13 @@ After checking out epic, building and using, these are the folders you'll have:
 - `core`\
     All core types: Hash, Block, Input, Output, and how to serialize them. Core mining algorithm, and more.
 - `debian`\
-    Tools to build our .deb packages
+    Tools to build our .deb packages.
 - `doc`\
     All documentation.
 - `etc`\
-    Docker files and others shell helpers
+    Docker files and others shell helpers.
 - `features`\
-    Feature files for cucumber tests
+    Feature files for cucumber tests.
 - `keychain`\
     Code for working safely with keys and doing blinding.
 - `p2p`\
@@ -46,21 +57,68 @@ After checking out epic, building and using, these are the folders you'll have:
 - `target`\
     Where the epic binary ends up, after the compile and build process finishes.
 - `tests`\
-    Cumcumber tests
+    Cumcumber tests.
 - `util`\
     Low-level rust utilities.
 
 # [Epic Wallet](https://github.com/EpicCash/epic-wallet) code structure
 
+After checking out epic-wallet, building and using, these are the folders you'll have:
+
 - `api`\
- Higher-level wallet functions which can be used by callers to operate on the wallet, as well as helpers to invoke and instantiate wallets and listeners
+    Code for ApiEndpoints accessible over REST.
 - `config`\
- Code for handling configuration.
+    Code for handling configuration.
 - `controller`\
- Library module for the main wallet functionalities
+    Library module for the main wallet functionalities.
+- `debian`\
+    Tools to build our .deb packages.
 - `doc`\
- All documentation.
+    All documentation.
+- `etc`\
+    Docker files and others shell helpers.
 - `impls`\
- Concrete implementations of types found in libwallet, are organized this way mostly to avoid any circular dependencies of any kind Functions in this crate should not use the wallet api crate directly
+    Concrete implementations of types found in libwallet, are organized this way mostly to avoid any circular dependencies of any kind Functions in this crate should not use the wallet api crate directly.
 - `integration`\
- 
+    Integration tests
+- `libwallet`\
+    Higher level wallet functions which can be used by callers to operate on the wallet, as well as helpers to invoke and instantiate wallets and listeners.
+- `src`\
+    Code for the `epic-wallet` binary.
+- `target`\
+    Where the epic binary ends up, after the compile and build process finishes.
+- `tests`\
+    Cumcumber tests.
+- `util`\
+    Low-level rust utilities.
+
+# [Epic Miner](https://github.com/EpicCash/epic-miner) code structure
+
+After checking out epic-miner, building and using, these are the folders you'll have:
+
+- `config`\
+    Code for handling configuration.
+- `core`\
+    All core types: Hash, Block, Input, Output, and how to serialize them. Core mining algorithm, and more.
+- `cuckoo-miner`\
+    Code for handling the cuckoo miner.
+- `debian`\
+    Tools to build our .deb packages.
+- `etc`\
+    Docker files and others shell helpers.
+- `features`\
+    Feature files for cucumber tests.
+- `ocl_cuckaroo`\
+    Implementation for opencl cuckaroo.
+- `plugin`\
+    Device specific plugins for the epic miner.
+- `progpow-miner`\
+    Progpow miner implementation.
+- `src`\
+    Code for the `epic-wallet` binary.
+- `target`\
+    Where the epic binary ends up, after the compile and build process finishes.
+- `tests`\
+    Cumcumber tests.
+- `util`\
+    Low-level rust utilities.
