@@ -4,6 +4,8 @@ The epic server is a node in the network that validates, propagates, and sometim
 
 # Installation
 
+This will guide you to install the Epic server on each OS:
+
 ## Windows
 
 The Epic server installation on windows is quite simple:
@@ -24,7 +26,6 @@ This requirements are necessary to run the epic server on Linux:
 - zlib1g
 - openssl
 
-
 You can run this command to install them:
 
 ```
@@ -43,6 +44,9 @@ sudo dpkg -i <your-librandomX.deb>
 ```
 
 ### Installing the epic server
+
+The best way to install the epic server on Linux is by using the deb installer. Although the binaries are also available on our download page.
+To install the deb, you can use this steps:
 
 1. Download the latest version of the [epic package here](https://github.com/EpicCash/epic/releases/latest).
 - On Linux we can use the deb installer with name `epic-<version>-linux-deb.tar.gz`
