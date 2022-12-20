@@ -4,9 +4,33 @@ The epic server is a node in the network that validates, propagates, and sometim
 
 # Installation
 
+## Windows
+
+The Epic server installation on windows is quite simple:
+
+1. Download the latest version of the [epic server for windows here](https://github.com/EpicCash/epic/releases/latest)
+2. Unpack the zip file
+
 ## Linux
 
+To install the Epic server on Linux, follow this steps
+
 ### Requirements
+
+This requirements are necessary to run the epic server on Linux:
+- libncurses5
+- libncursesw5
+- zlib1g
+- openssl
+
+
+You can run this command to install them:
+
+```
+sudo apt install libncurses5 libncursesw5 zlib1g openssl
+```
+
+### LibRandomX
 
 Before installing the epic server or other components (wallet, miner), we need to install the libRandomX dependency. The following steps explain how to install this dependency:
 
@@ -17,20 +41,19 @@ Before installing the epic server or other components (wallet, miner), we need t
 sudo dpkg -i <your-librandomX.deb>
 ```
 
-### Configuring the foundation.json
-
-```
-sudo mkdir -p /usr/share/epic/ && sudo cp ./foundation.json /usr/share/epic/foundation.json
-```
-
-
 # Running the Epic Server
 
 After you finished the installation, you can run it by executing the following command in the terminal:
 
+For Linux
 ```
-./epic
+epic
 ```
+For Windows
+```
+epic.exe
+```
+
 
 If you are running the epic server for the first time, it will use its [default configuration](https://github.com/EpicCash/epic/blob/3.0.0/doc/running.org#epic_config_default). If you want to save all epic server data in a custom directory check the section [Configuring a Custom Directory.](https://github.com/EpicCash/epic/blob/3.0.0/doc/running.org#epic_config_custom)
 
