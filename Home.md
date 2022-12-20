@@ -33,10 +33,14 @@ More details about Epic Cash can be found on our [Whitepaper](https://epic.tech/
 
 This Wiki was built to guide users and develops through Epic projects and binaries.
 
-## If you want to know the basics on how to run the binaries and build the projects:
+## Basics and Getting started :bulb: 
+
+If you want to know the basics on how to run the binaries and build the projects:
 - [Basics](https://github.com/EpicCash/documentation/wiki/Basics)
 
-## If you want to contribute with our code:
+## Contributing :bricks: 
+
+If you want to contribute with our code:
 - [Contributing](https://github.com/EpicCash/documentation/wiki/Contributing)
 
 # Our community
