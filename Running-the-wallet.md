@@ -8,12 +8,27 @@ Instruction of how to run the epic server can be found on [Running the server](h
 
 # Installation
 
-The following steps explain how to install and run the epic-wallet:
+This will guide you to install the Epic wallet on each OS:
 
-1. Download the latest version of the epic-wallet package [here](https://epic.tech/downloads/).
-2. Open a new terminal window and navigate to the directory where you downloaded the .deb file and execute the following command changing the argument <your-epic-wallet.deb> to the name of your downloaded file
+## Windows
 
-```
+To install the epic wallet on windows follow this steps:
+
+1. Download the latest version of the [epic wallet for windows here](https://github.com/EpicCash/epic-wallet/releases/latest)
+- The binary for Windows is `epic-wallet-<version>-win.zip`
+2. Unpack the zip file
+
+## Linux
+
+The best way to install the epic wallet on Linux is by using the deb installer. Although the binaries are also available on our download page.
+To install the deb, you can use this steps:
+
+1. Download the latest version of the [epic package here](https://github.com/EpicCash/epic/releases/latest).
+- On Linux we can use the deb installer with name `epic-wallet-<version>-linux-deb.tar.gz`
+2. Go to the downloaded file and unpack the tar file and install the binary with:
+```bash 
+tar -xf epic-wallet-<version>-linux-deb.tar.gz
+cd epic
 sudo dpkg -i <your-epic-wallet.deb>
 ```
 
@@ -21,8 +36,13 @@ sudo dpkg -i <your-epic-wallet.deb>
 
 Before you can use the Epic wallet, it must be initialized. This process will initialize your wallet’s database and create your secret master seed file. For this, we need to run the following command in the terminal:
 
+For Linux
 ```
 epic-wallet init
+```
+For Windows
+```
+epic-wallet.exe init
 ```
 
 You will then be prompted to enter a password. This password will be used to encrypt your master seed file, and you will need to provide this password every time you want to use your wallet. The output should be something like this:
@@ -40,8 +60,13 @@ Your wallet’s configuration file is located at ~~/.epic/main/epic-wallet.toml~
 
 You can also keep epic wallet’s data and configuration files in a custom directory. In the terminal, navigate to the directory in which you want Epic to store its files and run:
 
+For Linux
 ```
 epic-wallet init -h
+```
+For Windows
+```
+epic-wallet.exe init -h
 ```
 
 This will create an epic-wallet.toml file in the current directory that is configured to place its data files in the same directory. The epic-wallet command will always check the current directory for a epic-wallet.toml file, and if one is found it will use it instead of ~~/.epic/main/epic-wallet.toml~.
@@ -50,8 +75,13 @@ This will create an epic-wallet.toml file in the current directory that is confi
 
 Once you have initialized the wallet, we need to execute it in listen mode to be able to make transactions. With your [epic server running](https://github.com/EpicCash/documentation/wiki/Running-the-server), to execute the epic-wallet in listen mode, run the following command in a new terminal window:
 
+For Linux
 ```
 epic-wallet -e listen
+```
+For Windows
+```
+epic-wallet.exe -e listen
 ```
 
 You will be prompted to enter your wallet password. After you have inserted it, the wallet will start to listen for requests.
@@ -61,8 +91,13 @@ You will be prompted to enter your wallet password. After you have inserted it, 
 
 To check the contents of your wallet, use the info command:
 
+For Linux
 ```
 epic-wallet info
+```
+For Windows
+```
+epic-wallet.exe -e listen
 ```
 
 You should see an output like this:
