@@ -29,6 +29,16 @@ Epic Cash is an in-progress implementation of the MimbleWimble protocol. Epic Ca
 
 More details about Epic Cash can be found on our [Whitepaper](https://epic.tech/whitepaper/).
 
+# The Wiki
+
+This Wiki was built to guide users and develops through Epic projects and binaries.
+
+If you want to know the basics on how to run the binaries and build the projects:
+- [Basics](https://github.com/EpicCash/documentation/wiki/Basics)
+
+If you want to contribute with our code:
+- [Contributing](https://github.com/EpicCash/documentation/wiki/Contributing)
+
 # Our community
 
 Social Media:
