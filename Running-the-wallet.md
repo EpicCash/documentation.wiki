@@ -54,22 +54,7 @@ Password:
 
 Once this is done, your wallet seed file will be generated, and you will be given a 24 word recovery phrase which you can use to recover your wallet if you lose your seed file or forget the password. Write this phrase down using a pen and paper and keep it somewhere safe, since anyone who has this phrase can control all of your funds:
 
-Your wallet’s configuration file is located at ~~/.epic/main/epic-wallet.toml~. You can change the default node address, default listener ports and many more options by editing this file.
-
-# Initializing from a Custom Directory
-
-You can also keep epic wallet’s data and configuration files in a custom directory. In the terminal, navigate to the directory in which you want Epic to store its files and run:
-
-For Linux
-```
-epic-wallet init -h
-```
-For Windows
-```
-epic-wallet.exe init -h
-```
-
-This will create an epic-wallet.toml file in the current directory that is configured to place its data files in the same directory. The epic-wallet command will always check the current directory for a epic-wallet.toml file, and if one is found it will use it instead of ~~/.epic/main/epic-wallet.toml~.
+Your wallet’s configuration file is located at `~/.epic/main/epic-wallet.toml` for Linux/macOS or `C:/Users/<YOUR_USERNAME>/.epic/main/epic-wallet.toml` for Windows. You can change the default node address, default listener ports and many more options by editing this file.
 
 # Running the wallet API
 
@@ -120,3 +105,20 @@ Where:
 - **Immature Coinbase** denotes any coinbase transactions (i.e. won blocks by mining) that have yet to mature before they can be spent. For a block to mature, it has to wait for a certain number of blocks to be added to the chain.
 - **Awaiting Confirmation** is the balance that the wallet won’t spend until a given number of confirmations (number of blocks added to the chain since the block in which the transaction was confirmed). This defaults to 10 blocks.
 - **Locked by previous transaction** are outputs locked by a previous send transaction, which cannot be included in further transactions. These will generally disappear (become spent) when the transaction confirms.
+
+# Addendum
+
+## Initializing from a Custom Directory
+
+You can also keep epic wallet’s data and configuration files in a custom directory. In the terminal, navigate to the directory in which you want Epic to store its files and run:
+
+For Linux
+```
+epic-wallet init -h
+```
+For Windows
+```
+epic-wallet.exe init -h
+```
+
+This will create an epic-wallet.toml file in the current directory that is configured to place its data files in the same directory. The epic-wallet command will always check the current directory for a epic-wallet.toml file, and if one is found it will use it instead of `~/.epic/main/epic-wallet.toml` for Linux/macOS or `C:/Users/<YOUR_USERNAME>/.epic/main/epic-wallet.toml` for Windows.
