@@ -4,8 +4,8 @@ Epic Cash is the final point in the journey toward true P2P internet cash, the c
 currency aims to become the world’s most effective privacy-protecting form of digital money. In order to fulfill that goal, it satisfies
 the three principal functions of money: 
 
-1. Store of Value – can be saved, retrieved, and exchanged at a later time, and of predictable value when retrieved;
-2. Medium of Exchange – anything accepted as representing a standard of value and exchangeable for goods or services;
+1. Store of Value – can be saved, retrieved, and exchanged at a later time, and of predictable value when retrieved.
+2. Medium of Exchange – anything accepted as representing a standard of value and exchangeable for goods or services.
 3. Unit of Account – the unit by which the value of a thing is accounted for and compared.
 
 |                    | $ USD              | BTC                | EPIC               |
