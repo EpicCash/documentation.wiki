@@ -55,14 +55,13 @@ epic.exe
 ```
 
 
-If you are running the epic server for the first time, it will use its [default configuration](https://github.com/EpicCash/epic/blob/3.0.0/doc/running.org#epic_config_default). If you want to save all epic server data in a custom directory check the section [Configuring a Custom Directory.](https://github.com/EpicCash/epic/blob/3.0.0/doc/running.org#epic_config_custom)
+If you are running the epic server for the first time, it will use its [default configuration](https://github.com/EpicCash/epic/blob/3.0.0/doc/running.org#epic_config_default). If you want to save all epic server data in a custom directory check the section [Configuring a Custom Directory.](https://github.com/EpicCash/documentation/wiki/Running-the-server#configuring-your-epic-server)
 
-If you executed the epic server in Text-User-Interface mode (TUI), you should see a screen like this:
+By default the epic server will run in Text-User-Interface mode (TUI), and you should see a screen like this:
 
 ![image](https://user-images.githubusercontent.com/68653689/207712551-f97aa7a2-f618-4826-935a-ee02c4c4d485.png)
 
-:tada: With the server running you can move to configure your wallet :tada: 
-
+:tada: With the server running you can move to configure your epic wallet :tada: 
 
 # Addendum
 
@@ -81,8 +80,3 @@ epic server config
 ```
 
 This will create an `epic-server.toml` file in the current directory that is configured to place its data files in the same directory. The epic command will always check the current directory for an ~epic-server.toml~ file, and if one is found it will use it instead of ~~/.epic/main/epic-server.toml~. Therefore, we always have to navigate to the custom directory before running the epic server.
-
-
-
-
-
