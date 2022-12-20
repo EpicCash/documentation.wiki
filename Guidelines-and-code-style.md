@@ -8,7 +8,7 @@ A good PR should follow these rules:
 
 - Keep it small
 
-Giant snippets of code can make the reviewer lose track of the features that are being merged. A reviewer can only process 400 lines of code before his ability to find defects in the code start to diminish ([Cisco Systems study](https://smartbear.com/resources/case-studies/cisco-systems-collaborator/). 
+Giant snippets of code can make the reviewer lose track of the features that are being merged. A reviewer can only process 400 lines of code before his ability to find defects in the code start to diminish ([Cisco Systems study)](https://smartbear.com/resources/case-studies/cisco-systems-collaborator/). 
 
 - Keep it clean
 
