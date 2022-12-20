@@ -15,7 +15,6 @@ Epic Cash - Wiki
 
 - [Running the server](https://github.com/EpicCash/documentation/wiki/Running-the-server)
 - [Running the wallet](https://github.com/EpicCash/documentation/wiki/Running-the-wallet)
-- [Basic wallet operations](https://github.com/EpicCash/documentation/wiki/Basic-wallet-operations)
 - [Mining](https://github.com/EpicCash/documentation/wiki/Mining)
 
 #### Building the projects
