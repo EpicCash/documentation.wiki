@@ -77,6 +77,8 @@ By default the epic server will run in Text-User-Interface mode (TUI), and you s
 
 ![image](https://user-images.githubusercontent.com/68653689/207712551-f97aa7a2-f618-4826-935a-ee02c4c4d485.png)
 
+After that, allow your Epic node to synchronize to the latest block, which may take some time. “Header Chain Height” and “Chain Height” will match when fully synchronized.
+
 :tada: With the server running you can move to configure your epic wallet :tada: 
 
 # Addendum
