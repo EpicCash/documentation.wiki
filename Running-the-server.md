@@ -12,7 +12,7 @@ The Epic server installation on windows is quite simple:
 
 1. Download the latest version of the [epic server for windows here](https://github.com/EpicCash/epic/releases/latest).
 - The binary for Windows is `epic-<version>-win.zip`
-2. Unpack the zip file
+2. Unpack the zip file to a convenient location such as C:\Program Files\Epic
 
 ## Linux
 
@@ -46,11 +46,10 @@ sudo dpkg -i <your-librandomX.deb>
 ### Installing the epic server
 
 The best way to install the epic server on Linux is by using the deb installer. Although the binaries are also available on our download page.
-
-To install the deb, you can use these steps:
+To install the deb, you can use this steps:
 
 1. Download the latest version of the [epic package here](https://github.com/EpicCash/epic/releases/latest).
-- On Linux, we can use the deb installer with the name `epic-<version>-linux-deb.tar.gz`
+- On Linux we can use the deb installer with name `epic-<version>-linux-deb.tar.gz`
 2. Go to the downloaded file and unpack the tar file and install the binary with:
 ```bash 
 tar -xf epic-<version>-linux-deb.tar.gz
@@ -71,15 +70,16 @@ For Windows
 epic.exe
 ```
 
+
 If you are running the epic server for the first time, it will use its [default configuration](https://github.com/EpicCash/epic/blob/3.0.0/doc/running.org#epic_config_default). If you want to save all epic server data in a custom directory check the section [Configuring a Custom Directory.](https://github.com/EpicCash/documentation/wiki/Running-the-server#configuring-your-epic-server)
 
-By default, the epic server will run in Text-User-Interface mode (TUI), and you should see a screen like this:
+By default the epic server will run in Text-User-Interface mode (TUI), and you should see a screen like this:
 
 ![image](https://user-images.githubusercontent.com/68653689/207712551-f97aa7a2-f618-4826-935a-ee02c4c4d485.png)
 
-After that, allow your Epic node to synchronize to the latest block, which may take some time. `Header Chain Height` and `Chain Height` will match when fully synchronized.
+After that, allow your Epic node to synchronize to the latest block, which may take some time. “Header Chain Height” and “Chain Height” will match when fully synchronized.
 
-:tada: With the server running you can move to configure your epic wallet :tada: 
+With the server running you can move to configure your epic wallet.
 
 # Addendum
 
@@ -87,7 +87,7 @@ More information on how to customize your Epic server
 
 ## Configuring your Epic server
 
-By default, the epic server keeps all of its configuration files and data in the `~/.epic/main` for Linux/macOS or `C:/Users/<YOUR_USERNAME>/.epic/main` for Windows. The main server configuration file can be found in the file `epic-server.toml`. This file is fully documented and contains many configuration options for your Epic server. Leaving these values at their default should work for most people who simply want to run a node.
+By default, the epic server keeps all of its configuration files and data in the `~/.epic/main` for Linux/macOS or `C:/Users/<YOUR_USERNAME>/.epic/main` for Windows. The main server configuration file can be found in the file `epic-server.toml`. This file is fully documented and contains many configuration options for your Epic server. Leaving these values at their defaults should work for most people who simply want to run a node.
 
 #### Configuring a Custom Directory
 
@@ -97,7 +97,7 @@ For Linux
 ```
 epic server config
 ```
-For Windows
+For windows
 ```
 epic.exe server config
 ```
