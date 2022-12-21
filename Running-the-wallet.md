@@ -24,7 +24,7 @@ This will guide you to install the Epic wallet on each OS:
 
 ## Windows
 
-To install the epic wallet on windows follow this steps:
+To install the epic wallet on windows follow these steps:
 
 1. Download the latest version of the [epic wallet for windows here](https://github.com/EpicCash/epic-wallet/releases/latest)
 - The binary for Windows is `epic-wallet-<version>-win.zip`
@@ -33,7 +33,7 @@ To install the epic wallet on windows follow this steps:
 ## Linux
 
 The best way to install the epic wallet on Linux is by using the deb installer. Although the binaries are also available on our download page.
-To install the deb, you can use this steps:
+To install the deb, you can use these steps:
 
 1. Download the latest version of the [epic package here](https://github.com/EpicCash/epic/releases/latest).
 - On Linux we can use the deb installer with name `epic-wallet-<version>-linux-deb.tar.gz`
@@ -82,7 +82,6 @@ epic-wallet.exe -e listen
 ```
 
 You will be prompted to enter your wallet password. After you have inserted it, the wallet will start to listen for requests.
-
 
 # Check the wallet balance
 
