@@ -1,3 +1,13 @@
+# Table of contents
+
+- [Building the projects - macOS](#building-the-projects---macos)
+- [Requirements](#requirements)
+  * [Installing rust](#installing-rust)
+  * [Initialize Xcode and git](#initialize-xcode-and-git)
+  * [Install Cmake 3.17.5](#install-cmake-3175)
+- [Building the binaries](#building-the-binaries)
+  * [What was built](#what-was-built)
+
 # Building the projects - macOS
 
 This section will explain how to build the Epic Cash projects on macOS and the necessary requirements.
@@ -55,7 +65,7 @@ Then add it to PATH:
 export PATH="/Volumes/cmake-3.17.5-Darwin-x86_64/CMake.app/Contents/bin":"$PATH"
 ```
 
-# Building the projects
+# Building the binaries
 
 With all the requirements installed, clone the project you are trying to build ([epic](https://github.com/EpicCash/epic), [epic-wallet](https://github.com/EpicCash/epic-wallet) or [epic-miner](https://github.com/EpicCash/epic-miner) with:
 
@@ -77,4 +87,3 @@ A successful build should get the binary on:
 ```
 target/release/<project-name>
 ```
-
