@@ -14,11 +14,13 @@
   * [GPU Mining (ProgPoW)](#gpu-mining--progpow-)
     + [Configuring the miner with OpenCL](#configuring-the-miner-with-opencl)
     + [Running the GPU Miner (ProgPoW)](#running-the-gpu-miner--progpow-)
+- [Addendum](#addendum)
+  * [Setup Pool Mining (optional)](#setup-pool-mining--optional-)
 
 # About mining
 
 Miners are responsible for processing the transactions in the blockchain. That involves both computing power and luck.
-When a batch of transactions is processed, the first one responsible for processing it gains a reward and the fees on those transactions as Epic Cash Coins.
+When a batch of transactions is processed, the first one responsible for processing it gains a reward, and the fees on those transactions as Epic Cash Coins.
 
 To run the miner, you first must have:
 - The [epic server with status 'Running'](https://github.com/EpicCash/documentation/wiki/Running-the-server)
@@ -32,7 +34,7 @@ Mining can be done using these algorithms:
 - ProgPow for **GPUs**
 - Cuckoo for ASICs or 11GB+ GPUs
 
-In this guide we will focus into mining using CPUs and GPUs.
+In this guide, we will focus on mining using CPUs and GPUs.
 
 # Installation
 
@@ -40,7 +42,7 @@ This will guide you to install the Epic miner on each OS:
 
 ## Windows
 
-To install the epic wallet on windows follow this steps:
+To install the epic wallet on windows follow these steps:
 1. Download the latest Windows files as separate zip files or packaged zip file here: https://epic.tech/downloads/
 2. Extract the files to a convenient location such as C:\Program Files\Epic
 
@@ -50,7 +52,7 @@ You should have the following:
 
 ## Linux
 
-To install the epic wallet on windows follow this steps:
+To install the epic wallet on windows follow these steps:
 1. Download the latest version of the [epic package here](https://github.com/EpicCash/epic/releases/latest).
 2. Go to the downloaded file and unpack the tar file and install the binary with:
 ```bash 
@@ -67,11 +69,11 @@ For Linux you should have the following:
 
 ### Dependencies
 
-If you are planning to mine using GPU (ProgPow and CuckAToo31+), there are two possible ways, mine with [OPENCL](https://en.wikipedia.org/wiki/OpenCL) or [CUDA](https://en.wikipedia.org/wiki/CUDA). The main difference between CUDA and OpenCL is that CUDA is a proprietary framework created by Nvidia (working only with NVIDIA GPUs) and OpenCL is open source (working with AMD GPUs, NVIDIA GPUs and a series of other hardware). The general consensus is that if you have NVIDIA GPUs (that supports both CUDA and OpenCL), go with CUDA as it will generate better performance results. More information regarding this can be found [here](https://create.pro/blog/opencl-vs-cuda/)
+If you are planning to mine using GPU (ProgPow and CuckAToo31+), there are two possible ways, mine with [OPENCL](https://en.wikipedia.org/wiki/OpenCL) or [CUDA](https://en.wikipedia.org/wiki/CUDA). The main difference between CUDA and OpenCL is that CUDA is a proprietary framework created by Nvidia (working only with NVIDIA GPUs) and OpenCL is open source (working with AMD GPUs, NVIDIA GPUs, and a series of other hardware). The general consensus is that if you have NVIDIA GPUs (that support both CUDA and OpenCL), go with CUDA as it will generate better performance results. More information regarding this can be found [here](https://create.pro/blog/opencl-vs-cuda/)
 
-#### Dependencies - OPENCL
+#### Dependencies - OpenCL
 
-If you want to mine using OPENCL, you have to install it first. In Debian-based distributions (Debian, Ubuntu, Mint, etc.), to install the it just run the following command in the terminal:
+If you want to mine using OpenCL, you have to install it first. In Debian-based distributions (Debian, Ubuntu, Mint, etc.), to install it just run the following command in the terminal:
 
 ```
 sudo apt install ocl-icd-opencl-dev
@@ -93,7 +95,7 @@ For mining you can choose one of the following:
 
 The optimal number of cores to use is ~1–3 fewer physical cores than your CPU has, and fewer if you have less than 2 MB of L3 cache per core used. For example, use up to four cores if you have 8 MB of L3 cache. Users are recommended to test different numbers.
 
-If you do not want to modify number of CPU cores used, please skip this section.
+If you do not want to modify the number of CPU cores used, please skip this section.
 
 ### Configuring the miner with randomx
 
@@ -129,7 +131,7 @@ OpenCL works for both AMD and NVIDIA GPUs
 
 ### Configuring the miner with OpenCL
 
-Before running the OpenCL miner, first you must configure it:
+Before running the OpenCL miner, first, you must configure it:
 
 1. Open epic-miner folder and edit the epic-miner.toml (configuration file, openable with text editor).
 2. In line 40 `algorithm = "RandomX"`, replace `RandomX` with `ProgPow`
@@ -166,3 +168,35 @@ On Windows
 ```
 epic-miner-opencl.exe
 ```
+
+# Addendum
+
+## Setup Pool Mining (optional)
+
+Epic Cash is currently available on these mining pools and platforms:
+- [Icemining](https://icemining.ca/site/coins) (stratum address: epic.icemining.ca:4000. Balance viewable by entering username [here](https://icemining.ca/?address=))
+- [FastEpic](https://fastepic.eu/) ([instructions here](https://fastepic.eu/pool))
+- [Minerstat](https://minerstat.com/) (requires different setup, [see here](https://thanos-42.medium.com/how-to-mine-epic-on-minerstat-c690ca4d25f0))
+- HiveOS platform ([instructions here](https://rigamp.com/epic-cash-mining/))
+
+To mine on a stratum mining pool, follow these steps:
+1. Open epic-miner folder and edit the epic-miner.toml (configuration file, openable with text editor).
+2. Find lines:
+```
+# listening epic stratum server url
+stratum_server_addr = “127.0.0.1:3416”
+# login for the stratum server (if required)
+#stratum_server_login = “http://192.168.1.100:3415"
+# password for the stratum server (if required)
+#stratum_server_password = “x”
+```
+3. Remove `#` from these three lines:
+```
+stratum_server_addr = “127.0.0.1:3416”
+#stratum_server_login = “http://192.168.1.100:3415"
+#stratum_server_password = “x”
+```
+4. In stratum server address, replace `127.0.0.1:3416` with your pool’s stratum address, i.e. `epic.icemining.ca:4000`
+5. In stratum server login line, replace `http://192.168.1.100:3415` with your username in quotes.
+6. In stratum server password line, replace “x” with a strong password in quotes for withdrawing your coins. Do not share the password or lose it, or you may lose your funds. Once the password is set, it cannot be changed.
+7. Run the miner
