@@ -2,7 +2,7 @@
 
 This section will guide you through the basics of Epic Cash.
 
-It's divided into two basic sections:
+It's divided into three basic sections:
 
 ## Getting started :bulb:
 
@@ -14,6 +14,14 @@ Here are the basic topics:
 - [Running the wallet](https://github.com/EpicCash/documentation/wiki/Running-the-wallet)
 - [Making the basic wallet operations](https://github.com/EpicCash/documentation/wiki/Basic-wallet-operations)
 - [Mining](https://github.com/EpicCash/documentation/wiki/Mining)
+
+## User guides :books: 
+
+Has more information about the project, like how to do transactions and details about mining.
+
+Here are the basic topics:
+- [Epic wallet](https://github.com/EpicCash/documentation/wiki/Epic-wallet)
+- [Epic miner](https://github.com/EpicCash/documentation/wiki/Epic-miner)
 
 ## Building the projects :toolbox:
 
