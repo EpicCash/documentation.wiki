@@ -16,7 +16,7 @@ To install the epic wallet on windows follow this steps:
 
 1. Download the latest version of the [epic wallet for windows here](https://github.com/EpicCash/epic-wallet/releases/latest)
 - The binary for Windows is `epic-wallet-<version>-win.zip`
-2. Unpack the zip file
+2. Unpack the zip file to a convenient location such as C:\Program Files\Epic
 
 ## Linux
 
