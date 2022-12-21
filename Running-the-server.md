@@ -1,3 +1,17 @@
+# Table of contents
+
+- [About the Epic server](#about-the-epic-server)
+- [Installation](#installation)
+  * [Windows](#windows)
+  * [Linux](#linux)
+    + [Requirements](#requirements)
+    + [LibRandomX](#librandomx)
+    + [Installing the epic server](#installing-the-epic-server)
+- [Running the Epic Server](#running-the-epic-server)
+- [Addendum](#addendum)
+  * [Configuring your Epic server](#configuring-your-epic-server)
+      - [Configuring a Custom Directory](#configuring-a-custom-directory)
+
 # About the Epic server
 
 The epic server is a node in the network that validates, propagates, and sometimes produces new blocks (for the latter, you need a miner), which is basically a collection of processed transactions. In this section, we explain how to install and setup your epic server.
