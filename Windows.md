@@ -1,3 +1,12 @@
+# Table of contents
+
+- [Building the projects - Windows](#building-the-projects---windows)
+- [Requirements](#requirements)
+  * [Installing the requirements using chocolatey](#installing-the-requirements-using-chocolatey)
+  * [Installing rust](#installing-rust)
+- [Building the binaries](#building-the-binaries)
+  * [What was built](#what-was-built)
+
 # Building the projects - Windows
 
 This section will explain how to build the Epic Cash projects on Windows and the necessary requirements.
@@ -48,7 +57,7 @@ The output should be something like this:
 rustc 1.60.0 (xxxxx)
 ```
 
-# Building the projects
+# Building the binaries
 
 With all the requirements installed, clone the project you are trying to build ([epic](https://github.com/EpicCash/epic), [epic-wallet](https://github.com/EpicCash/epic-wallet) or [epic-miner](https://github.com/EpicCash/epic-miner) with:
 
