@@ -1,4 +1,21 @@
-# About the mining
+# Table of contents
+
+- [About mining](#about-mining)
+- [Installation](#installation)
+  * [Windows](#windows)
+  * [Linux](#linux)
+    + [Dependencies](#dependencies)
+      - [Dependencies - OPENCL](#dependencies---opencl)
+      - [Dependencies - CUDA](#dependencies---cuda)
+- [Mining](#mining)
+  * [CPU Mining (RandomX)](#cpu-mining--randomx-)
+    + [Configuring the miner with randomx](#configuring-the-miner-with-randomx)
+    + [Running the CPU Miner (RandomX)](#running-the-cpu-miner--randomx-)
+  * [GPU Mining (ProgPoW)](#gpu-mining--progpow-)
+    + [Configuring the miner with OpenCL](#configuring-the-miner-with-opencl)
+    + [Running the GPU Miner (ProgPoW)](#running-the-gpu-miner--progpow-)
+
+# About mining
 
 Miners are responsible for processing the transactions in the blockchain. That involves both computing power and luck.
 When a batch of transactions is processed, the first one responsible for processing it gains a reward and the fees on those transactions as Epic Cash Coins.
@@ -72,13 +89,13 @@ For mining you can choose one of the following:
 - CPU Mining (RandomX)
 - GPU Mining (ProgPoW)
 
-# CPU Mining (RandomX)
+## CPU Mining (RandomX)
 
 The optimal number of cores to use is ~1–3 fewer physical cores than your CPU has, and fewer if you have less than 2 MB of L3 cache per core used. For example, use up to four cores if you have 8 MB of L3 cache. Users are recommended to test different numbers.
 
 If you do not want to modify number of CPU cores used, please skip this section.
 
-## Configuring randomx
+### Configuring the miner with randomx
 
 Before you run the miner, we may need to change the default configuration:
 
@@ -93,7 +110,7 @@ threads = 3
 file_log_level = “Debug”
 ```
 
-## Running the CPU Miner (RandomX)
+### Running the CPU Miner (RandomX)
 
 To run the CPU miner you can just run:
 
@@ -110,7 +127,7 @@ epic-miner.exe
 
 OpenCL works for both AMD and NVIDIA GPUs
 
-## Configuring OpenCL
+### Configuring the miner with OpenCL
 
 Before running the OpenCL miner, first you must configure it:
 
@@ -137,7 +154,7 @@ device = 2
 driver = 2
 ```
 
-## Running the GPU Miner (ProgPoW)
+### Running the GPU Miner (ProgPoW)
 
 To run the GPU miner you can just run:
 
