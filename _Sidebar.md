@@ -19,8 +19,8 @@ Epic Cash - Wiki
 
 #### User guides
 
-- [Epic wallet]()
-- [Epic miner]()
+- [Epic wallet](https://github.com/EpicCash/documentation/wiki/Epic-wallet)
+- [Epic miner](https://github.com/EpicCash/documentation/wiki/Epic-miner)
 
 #### Building the projects
 
