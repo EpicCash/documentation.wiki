@@ -1,3 +1,12 @@
+# Table of contents
+
+- [Epic code structure](#epic-code-structure)
+  * [Files in the root of the project](#files-in-the-root-of-the-project)
+  * [.epic structure](#epic-structure)
+- [[Epic server](https://github.com/EpicCash/epic) code structure](#-epic-server--https---githubcom-epiccash-epic--code-structure)
+- [[Epic Wallet](https://github.com/EpicCash/epic-wallet) code structure](#-epic-wallet--https---githubcom-epiccash-epic-wallet--code-structure)
+- [[Epic Miner](https://github.com/EpicCash/epic-miner) code structure](#-epic-miner--https---githubcom-epiccash-epic-miner--code-structure)
+
 # Epic code structure
 
 Epic is built in [Rust](https://www.rust-lang.org/), a memory-safe, compiled language. Performance critical parts like the Cuckoo mining algorithm are built as plugins, making it easy to swap between algorithm implementations for various hardware. Epic comes with CPU and experimental GPU support.
