@@ -1,3 +1,15 @@
+# Table of contents
+
+- [Guidelines](#guidelines)
+  * [Pull Requests Guideline](#pull-requests-guideline)
+  * [Commits Guideline](#commits-guideline)
+    + [Structure of a commit](#structure-of-a-commit)
+    + [The different tags](#the-different-tags)
+    + [Examples](#examples)
+- [Code style](#code-style)
+  * [Install rustfmt](#install-rustfmt)
+  * [Running rustfmt](#running-rustfmt)
+
 # Guidelines
 
 This section will help you to follow Epic's guidelines
