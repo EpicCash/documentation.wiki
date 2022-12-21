@@ -17,6 +17,11 @@ Epic Cash - Wiki
 - [Running the wallet](https://github.com/EpicCash/documentation/wiki/Running-the-wallet)
 - [Mining](https://github.com/EpicCash/documentation/wiki/Mining)
 
+#### User guides
+
+- [Epic wallet]()
+- [Epic miner]()
+
 #### Building the projects
 
 - [Linux](https://github.com/EpicCash/documentation/wiki/Linux)
