@@ -4,8 +4,8 @@
   * [Files in the root of the project](#files-in-the-root-of-the-project)
   * [.epic structure](#epic-structure)
 - [Epic server code structure](#epic-server-code-structure)
-- [Epic Wallet code structure](#epic-wallet--code-structure)
-- [Epic Miner code structure](#epic-miner--code-structure)
+- [Epic Wallet code structure](#epic-wallet-code-structure)
+- [Epic Miner code structure](#epic-miner-code-structure)
 
 # Epic code structure
 
