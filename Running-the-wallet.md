@@ -1,3 +1,15 @@
+# Table of contents
+
+- [About the Epic wallet](#about-the-epic-wallet)
+- [Installation](#installation)
+  * [Windows](#windows)
+  * [Linux](#linux)
+- [Initialize the Wallet](#initialize-the-wallet)
+- [Running the wallet API](#running-the-wallet-api)
+- [Check the wallet balance](#check-the-wallet-balance)
+- [Addendum](#addendum)
+  * [Initializing from a Custom Directory](#initializing-from-a-custom-directory)
+
 # About the Epic wallet
 
 The epic wallet is quite literally your wallet. It’s where your account’s balance is stored and where you spend and receive money.
