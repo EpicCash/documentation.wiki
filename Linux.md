@@ -1,3 +1,12 @@
+# Table of contents
+
+- [Building the projects - Linux](#building-the-projects---linux)
+- [Requirements](#requirements)
+  * [Installing randomx](#installing-randomx)
+  * [Installing rust](#installing-rust)
+- [Building the projects](#building-the-projects)
+  * [What was built](#what-was-built)
+
 # Building the projects - Linux
 
 This section will explain how to build the Epic Cash projects and the requirements to do so.
