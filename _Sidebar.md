@@ -5,6 +5,7 @@ Epic Cash - Wiki
 
 ### [About Epic Cash](https://github.com/EpicCash/documentation/wiki)
 
+- [Introduction to MimbleWimble and Epic](https://github.com/EpicCash/documentation/wiki/Introduction-to-MimbleWimble-and-Epic)
 - [Main features](https://github.com/EpicCash/documentation/wiki/Main-features)
 
 ---
