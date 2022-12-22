@@ -1,5 +1,3 @@
-![main features](https://user-images.githubusercontent.com/68653689/207448635-e80f225c-75f2-42dc-8f8a-584f13be2b7d.png)
-
 # Main features
 
 Epic Cash possesses the key qualities to be an ideal currency: 
