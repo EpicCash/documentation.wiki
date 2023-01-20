@@ -86,36 +86,31 @@ Example of sending 10 Epic Cash:
 ```
 epic-wallet send -m emoji 10
 ```
-Then you will get an emoji string like: 🏆🥇😫🤵🚪🈯🍻🥾📩📟💃🧛📨👄💝🈶🥁🧎🦨📵📭😡🦦🤞🐉🦷🚑🙇🧷📞🪞🥼💸🤎🚟🦿🍱🈶🤯🤶📹😀🍻🚰🧽🧖🦢🦟💳📞🪞🥼💸🤎🚟🦿🍱⛔❌🃏📩❔🏧🏰👚🈯🍳👝📷🤪🐜💂💰👄👥👍🐒🤎🍓👇🦣🕋🧀🥊🫖🚺🦢🥪🪴🧛🎌🎮🏺🏠🥜🥪🧉🧗🧀🥪🍼👦🦢🍩🫖💲🦧🚸👢♿🐁🃏🎧💒🦦🤰🐒😀🪞👷🚪🔀🦦🦿🥤🤲🧠🩲🍸🔼🎌🌮🍼🧖🧅🎣🛁🧗👵🦟🧉🔫🥜👝🍹🤲🦀🔃🥤🤏🥜🤘🪑🚳🧀🍮👢🏠💾🏏🏴📶🥫🚸🛁🤟🦢🏸🌿📝🏴🔅🍸🔼🧑🈶🐉🦷🦏🚸📉👄💝🈶📷🤨🎁👞💰👄🤎🏩🐒🧛📔👞🎼🈲📃🈶🍱👃🥂📵📩🦷🪲🚱🦣😯🦝🧱🔏😎🧝🃏🍱👄🎊👝🏁🧖🧅👑🧊🆑🦞🤶🍀❗🍾🤟🔌🕋📔🤳🛁👄🦴🔜🔌🈲🦧🚾🍾🚺💰👌🍀🔼🎇🧜🚪🤟🏃🚳🍹🤟🎊🩲🍾🕋🧅🔛🧉🤟🔌🧛🔌❗🦣👸👞😯🦏🏨🎧🥶📜🐮🦣🌜😠🈶🪞🧖🐛🐕💳🧎🌴👇🐒🍍🔡👓📫🦿🤯🎅📭😎🛃👞🦣🌟🐭🏑🍼🤏🦝♿🥢👦🦞⚾🪴🦷🦝🚱🍀🈵👵👌🥄🪵🔌🍫🚪🤟🔌🧢🌿👄🦀🎂🔌🕋🏁🚸👢🔼🦢👋🍀⛺🥁🍮🍀🏠🪞🦟🧉🦷🦤🩲🧉🤲💷🃏🐉🤛🎐🙋📭🤶🦦🦿🧮🚳🐭👋🍸❔🔌🤞🛁🧗🐓🍬 👢🪵🦤🤞🪴🦷🏴🚸🥢🤏🦞🤏👢🚺🐏🏸🍸⛺💻🏑🍾❗🦤👗👢❗🏃🎂🍸🚺🐓🧁🥢🤟🥜🔛🍹👄🎇🔃🍸🆑🏴🏑🌿👄📖🪰👚🤲🧠🏸🥢🧖🦝🍮🍸🈵🐏🎳🧴📶🥜🚾🌴🆔🏁🦹🌵🈵🐭🚾🥢👦🦧🎅🧊❔🐔🤌🏁🧗🥔👝🪞👄🧔🧇🥄🤑🎏🏀🚪🎅🪝🩲🌵❔🔌🎂🔌🤑🔌🍮🏴🆑🦝🔜🧊🏭🏴♿🏴🏠🔌🌮👢🤑🐔🎣🔌📶🦝👑🫖🤪🦝📶🏁🤟🎏🚸👚🧖🦀👝🍀🚺🧅🦂🥄💲🦆🪰🔌🆔🥔🏸🍀🔛🦧♿🏴🏠📔🧜🍸🔼🦧🎣🧮🆔🦀🍬🛁🧖📔🧥🏺🚳🧅🫔🧴🔛💷🩲🌿🦷🦤🔛🌴💈🧴🍩🧉👄🦴🧁🍾🈵🪜🤙🥄📶🧴♿🪑🈵🎊🦟🔌❗🦝📶🧴📶🦞🪰🧊🈵🎏🐝🥄🕋📔🧢👚👦🧀🐝🥄🤑🪝🐝🪞🧖📔🔃🧉🦷 🐔🐝🍹🤲💾🔚🔋👄🧠🧛🧴🈵🪜🧢👚🤟🧴🧁🧮💲🦀🦂🌵🚳🥜🚸🔌🈵🦤🔝🫖🚳🐓🔝🍾🪵🪜🔜👢🚺🦧🤶🔋🤟🦧👝🔌⛺🏴🤿🧺🪵🦧🔛🏴🚳🍾🚱🍸🕋🦆👗🥢🎅🦤🤶🧺🆑💸🧢🍾🔛💰🎂🏺❗🐭🍩🍹🤲💸🧛🛁🤟🦝🍫🧉🧖🦝♿🍾🆑🦆🫔🔋🤟🪜🤏🍀🤑🥫🍫🧋🧗🧀🩲🍹🧛🦢🧁🌴🈲🎌🦠👢📶🐓🎂🔌💈🦞🦹🍼🤏🧅👑🍸🤪🦧🍪🔌🈲📔🍬🏺🪵🧋👌🏴🤑💸🍩🔋🧗🏃🔃🫖❗🥫🩲🔌🏭🦢🦸🍹🎅👵👝💾🤟🎏🏏🍸🤑🪜🍪🧊❔🦪🏏🥢🤲🦀🧜🧉🔫🐓👝🌵💲🐭🎦🍾❗🐔🔄🥄🚳🥫👋🔋🤟🦤👌👢💲🦧👌🍹🤏🧋🍬🥄🤑💸🧢🏺📶🧋🤳🍸🤑💸🚺🏁🤏🦢👋🪞🦷🐔🔅🔋🧗🧋🍮🌵💈🦢🏸🍹👦🧋🦂🔋👄🧋🏸🔌🚺🦦🎣🧉🔫🐔🏑🌵💈🏁🦠🚪🤏🦀🎣🧋🔫🐔⚾👢🏭🦞🦂🌴🪵🐔🤿🍀🚳🎌🏸🌵⛺🐭🏸🪞🎅🥜🍩🛁🧛🐔🔆🪑🤑🧴👋🧺🔛🧋🧁🍸🏠🥜🔛🔌📶🪞🥊🌿🧖🦆🦂🔌🈲🏴🤳🧺❗🍾🧛🧊🈵🦀🚺🛁🧛🐭🔆🌵❗🥫🤟🧉🦷🔌🎳🥤🧗🎌🎂👢⛺🧀🫔👚👦🥜🤌🧴🤑🐏🥊👢❗🐏🧜🪴🔫💸🧛🏺📶🥜🤟🚪🧗🏴🚱👢🤑💸🚺🌳🔫💾🏸💾👦🐭🔚🏴⛺🎄🧇🍸🏠🐔🥌🧴📶🧀🦠🏴🆔🏁🤿🌵🈵🎄🤙🍹🔫📔🫔🍀🔼💾🍫🌴⛺🎄👝🌵🤪🥫🔛🍀🚺🧋🎅🪞🔫🐔🥊🥤🎅🧑🎂🌿🤲🦴🍮🫖🪵🎇👗🥢🔫🦴🦸🍀💈🧅🏏🌴🪵🦝👌🍼🔫🥫🫔🍼👄🦴📶🫖🤑🎊🍬🏴🈲🥔🩲🪴🤲🐔🧇🌳🎅🦆🎳🍸🔼🧴🔜🍸🚺🔗🐞🛁👦💾👋🪴🎅🎄🫔🌿👄🔌🚾🔌🔛🥜👑🍀🔼🏁🤟🔌🔼🥔🏀🍀🆑💾👋🍀🤑💸🐝🫖⛺🧅👝🥤🧖🐏🩲🥄💈🧅🔃🪴🎅💻🧁🧊🆑🦧🤞🌴🏭🏃📶🧋🧖🦢🌮🧴⛺🎄🚳🧺🔼🦧🪰🍀🔛🎏🦟🧮❗🦞🥌🔋🤲🦪🍩🫖🤪🔌🍪🔌🪵💸👌🧉📝💻🧇🚪👄🥜🦠🌳📝🏁🔜🫖🆑📖🧁🪑🈲🦧🤏🪴🤲🦞🤙🛁🤲✨🪰🪴🔫📔🔃🔌🔼💷🏑🪑🚺💻👝👚👄🐔🎳🥄🈵🪞🎣🪑🔛🏴🤙🌳🔫🧅🔝🪞🔫🎏🧜🧉🤲🧔🍪🧊🔛🦀🧢🥄💲🐔🤿🚪🎅🪜🤌🍸🤪🏁🧢🏴❔🦆🎳🌴🆑🦤🥊👢🈵🐓🍫🍸❗💾🔄🪞🧗🏴🎳🏁🤲🦢🍩🧊🤑🏁🍬🏁🧗💻🏸🔋📝📔🔚🏺🚳🦞👗🧉👄🧴🤞🍼👄🐔🥌🚪🤟🦀🔅🍀🪵🎇🚾🫖🈵🥫🍮🪴🔫💰🦂🪴🤲🦦🦂🪞🔫📖🍮🥄❔📖🦟🫖🈵🎄🍫🚪🧗🦦👑🏺💲🥜🔆🧊🈲🪞🍫🧮🏠🐓🧁🫖🕋🦝💅👚🔫🐓🍫👢❗🥁🎅🫖❗🥁🤟🏺🔼🧍🍫🥤🎅🦤🎣🍸🕋🏁🧥🧺🏭🥁🧇👢🆑🪞🥊💾🎅🦤🤳🧺🏭💾🦠🔌❗👵📶🌳🧛🥜🎣🛁🧛🔌🍪🍀❔💾🔜🧊🏭🐭🤏🏺🚳🔌🥌🔋🎅🎇🚱🌴🚳💾📶🧴🔛🦧🩲🧺🕋🐏🎳👢🤑🔗🩲🚪🤟🦢🎂🍀❔🥫🔛🔋🧗🦞🔝🧴⛺🧅🔅🐒🛸❌🃏🎥🧎🦏🦹📹🔚🦦💃📏🦷🪞🧢🎧🏧🐏💄🦣🌟🐽🦫👚🤎🎠👍🐒🧛📖🥗🍱👄🪝🏸🌵🤑🏅👍🐒😥🪂🚷🥻🤾📙🥿🧽🔀🦦🦿🌵🦿🤯🦹💼🤏📃🏭🦣🌟🐭🏸🌵🤑🎏🏸🌵🤑🎏🏸🌵🤑🎏🏸🌵🤑🎏🏸🌵🤑🎏🏸🌵🤑🎏🏸🌵🤑🎏🏸🌵🤑🎏🏸🌵🤑🎏🏸🌵🤑🎏🏸🌵🤑🎏🏸🌵🤑🎏🏸🌵🤑🎏🃏🐉🦷🎒🐞🚪🔆🧃🏭📷🤱🦦🦿🌵🤑🎏🏸🌵🤑🎏🏸🌵🤑🎏🏸🌵🤑🎏🏸🌵🤑🎏🏸🌵🤑🎏🏸🌵🤑🎏🏸🌵🤑🎏🏸🌵🤑🎏🏸🌵🤑🎏🏸🌵🤑🎏🏸🌵🤑🎏🏸🌵🤑🎏🏸🌵🤑🎏🏸🌵🤑🎏🏸🌵🤑🎏🏸🌵🤑🎏🏸🌵🤑🎏🏸🌵🤑🎏🏸🌵🤑🎏🏸🌵🤑🎏🏸🌵🤑🎏🏸🌵🤑🎏🏸🌵🤑🎏🏸🌵🤑🎏🏸🌵🤑🏅👸🪖🚠❌🃏👚😎🚛👠💴👄🚣🤙🌵🤑🎏🏸🌵🤑🎏🃏🐉🦷🪞👑🦣🌟🦦🏸🌵🤑🎏🃏🐉🦷🧠👓🧷🤽🍓👇🦣🔼🌴👍🐒😥🪂🚷🥻🤾📙🥿🧽🔀🦦🦿🌵🦿🤯🤷👚🈯 🍳👝📷🤪🐜💂🥻👦🐛🪰🦣🌜😠🈶📷👐🦦🦿🌵🦿🤯🤷🎼🦷🔢👝🥻🦷🔢👠🛁📟🎒🐞🚪🔆🌴👇🦣🤑🍾🤳🪑❔🥫🧛🧺🈵🧍🦂🍹🤏🧅👋🧉🧛🧅🤞🏺💈🐭🔜🔌⛺🧠🎣🌵🕋🥜⚾🧊🤪🪞🤳🧮❗🎏⚾🔋🧛🦦👑🔌🤪🧴🔛🌳🧖🦝🦹👢🏬🐁🃏📮❔🦏🦡💾📟🌀🏦💾👯🦦🦿🌵🔛🦤🫔🧋🤲🎏🚾🧴🈲🧋🍮🫖🚺💰🔚🧉👄🐭🍮🌳🎅🦧👝🧮🚺🦪🦠🏁📝🍾🍬🍹🧗🪝🥊🥤📝💾🔃🏴💈🧅🐝🪞🔫💾🧢🌳🧗🪕🩲🥄🦿🤯🤷👚🈯🧈🏭📷🤱🦦🙎🎼😥😷🃏🔏🧎🍸🚾🧷👯🦦🙎🎼😥😷🃏🔏🧎🍸🚾🧷💆🚑📵🧻👄💗🥷📹🙁🏧🥻
 2. Then you will get an emoji string that you will send to the receiver, then this string is the input for the receive command.
 3. Wait for the receiver to create a response string of emojis and send it back to you.
 4. After receiving the string of emojis, finalize the transaction with this command:
 ```
 epic-wallet finalize -m emoji -i ResponseStringOfEmojis
 ```
-Example of finalizing transaction in a file named Transaction.tx.response:
+Example of finalizing a transaction in a string of emojis:
 ```
-epic-wallet finalize -i TransactionName.tx.response
+epic-wallet finalize -m emoji -i 🥉🎨📏🤛🪞🥼💸🤎🚟🧞📷😶🪒🈶🍚🌖🦥🦹💳...
 ```
 
-### Receive Epic Cash with Transaction File
+### Receive Epic Cash with Emojis
 
-This will guide you to receive Epic Cash using transaction files:
+This will guide you to receive Epic Cash using Emojis:
 
-1. Place the transaction file in the same folder as your epic-wallet
+1. Get the string of emojis from the sender, here we will call SentStringOfEmojis
 2. Run this command:
 ```
-epic-wallet receive -i TransactionName.tx
+epic-wallet receive -m emoji -i SentStringOfEmojis
 ```
 Example of receiving Epic Cash in a file named Transaction.tx:
 ```
-epic-wallet receive -i Transaction.tx
+epic-wallet receive -m emoji -i 🏆🥇😫🤵🚪🈯🍻🥾📩📟💃🧛...
 ```
-3. An Epic Cash `TransactionName.tx.response` file will be generated in the same folder as epic-wallet. Send this file back to the Epic Cash sender to process.
-4. The Epic Cash sender must place the `TransactionName.tx.response` file in the same folder as their epic-wallet, and finalize the transaction with this command:
-```
-epic-wallet finalize -i TransactionName.tx.response
-```
+3. Then you will get an emoji string ReceiveStringOfEmojis. Send this string back to the sender to finalize this transaction.
 
 ## Using Transaction Files
 
