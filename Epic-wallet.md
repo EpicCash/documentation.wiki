@@ -112,6 +112,7 @@ Example of receiving Epic Cash with emojis:
 epic-wallet receive -m emoji -i 🏆🥇😫🤵🚪🈯🍻🥾📩📟💃🧛...
 ```
 Note: Here we cut the string of emojis and add the ... to the end to make it readable on the wiki. The number of emojis that can be generated can exceed a few hundred in rare cases.
+
 3. Then you will get an emoji string ReceiveStringOfEmojis. Send this string back to the sender to finalize this transaction.
 
 ## Using Transaction Files
