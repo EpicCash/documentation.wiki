@@ -101,12 +101,12 @@ epic-wallet finalize -m emoji -i 🥉🎨📏🤛🪞🥼💸🤎🚟🧞📷�
 
 This will guide you to receive Epic Cash using Emojis:
 
-1. Get the string of emojis from the sender, here we will call SentStringOfEmojis
+1. Get the string of emojis from the sender, here we will call SentStringOfEmojis.
 2. Run this command:
 ```
 epic-wallet receive -m emoji -i SentStringOfEmojis
 ```
-Example of receiving Epic Cash in a file named Transaction.tx:
+Example of receiving Epic Cash with emojis:
 ```
 epic-wallet receive -m emoji -i 🏆🥇😫🤵🚪🈯🍻🥾📩📟💃🧛...
 ```
