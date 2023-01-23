@@ -8,7 +8,9 @@ This document is structured into three sections: Improvements, New Features, and
 
 ## Improvements
 
-**Fast usernet:** Sometimes the user wants to test/simulate an EPIC environment without using real EPIC coins, and in a private network. That is the main idea of usernet, which is a private and local network that works just as the mainnet but only on the local machine allowing all testing to be done safely and isolated from the main net. In most cases, the users just want to test new features or just want to see how EPIC works, and it should be faster to mine some EPICs and store them in a testing wallet, to than start using the mainnet.
+### Fast usernet
+
+Sometimes the user wants to test/simulate an EPIC environment without using real EPIC coins, and in a private network. That is the main idea of usernet, which is a private and local network that works just as the mainnet but only on the local machine allowing all testing to be done safely and isolated from the main net. In most cases, the users just want to test new features or just want to see how EPIC works, and it should be faster to mine some EPICs and store them in a testing wallet, to than start using the mainnet.
 
 By thinking about that, we reduced the difficulty of mining on the usernet, in order to accept more blocks. Basically, a single miner can now mine approximately 80 blocks/min and add the rewards in a testing wallet to make some transactions, test new features, and so on.
 
@@ -17,6 +19,7 @@ All you need to setup the local epic node is to execute the following command:
 ```shell
 epic --usernet --onlyrandomx
 ```
+
 Where:
 - **epic** is the binary for execution;
 - **--usernet** is the flag that defines that the node will be for the testing network;
@@ -24,11 +27,15 @@ Where:
 
 There is also the need for a testing wallet to simulate on usernet. The epic-wallet also accepts the --usernet flag.
 
-**Foundation file:** as EPIC has a foundation wallet, there is the foundation.json file that stores the transaction to this specific wallet. When we updated epic-server from v2.17 to v3.0.0, there was a problem of using the correct foundation.json file. Many times we needed to change it manually. So, from now the correct file is used.
+### Foundation file
+
+As EPIC has a foundation wallet, there is the foundation.json file that stores the transaction to this specific wallet. When we updated epic-server from v2.17 to v3.0.0, there was a problem of using the correct foundation.json file. Many times we needed to change it manually. So, from now the correct file is used.
 
 ## New features
 
-**Algorithm arbitration policies:** in order to apply a fair reward distribution over the miner users, the epic-server has a policy that specifies from what algorithm the next block must come. Currently, there are three algorithms of proof-of-work that the epic-miner is able to do: RandomX (CPU-only), ProgPow (GPU-only), and Cuckatoo (GPU-only). The default policy applies a percentage of block acceptance from each one of the three algorithms. The default policy is currently applied on mainnet, and was previously applied also on floonet.
+### Algorithm arbitration policies
+
+In order to apply a fair reward distribution over the miner users, the epic-server has a policy that specifies from what algorithm the next block must come. Currently, there are three algorithms of proof-of-work that the epic-miner is able to do: RandomX (CPU-only), ProgPow (GPU-only), and Cuckatoo (GPU-only). The default policy applies a percentage of block acceptance from each one of the three algorithms. The default policy is currently applied on mainnet, and was previously applied also on floonet.
 
 In order to facilitate for users to mine as faster as possible, we added two new arbitration policies available for floonet and usernet: **onlyradomx** and **noprogpow**.
 
@@ -47,7 +54,9 @@ NOTE: Currently, the floonet node is operating with the noprogpow policy. So, if
 epic --floonet --noprogpow
 ```
 
-**API methods:** the epic-server provides a set of API methods that the users can integrate with their own applications to get some details about the blockchain and the network used. Basically, they are POST and GET methods from the HTTP protocol, and can respond with the current chain height; the current status of the node; how many peers are connected; and so on.
+### API methods
+
+The epic-server provides a set of API methods that the users can integrate with their own applications to get some details about the blockchain and the network used. Basically, they are POST and GET methods from the HTTP protocol, and can respond with the current chain height; the current status of the node; how many peers are connected; and so on.
 
 In this new release, we added two new methods: **get_blocks** and **get_last_n_kernels**.
 
@@ -61,6 +70,7 @@ The get_blocks respond with a list of the reachable blocks on the chain, before 
 	"id": 1
 }
 ```
+
 The parameters needed are:
 **START_HEIGHT:** the number of the initial block on the range;
 **END_HEIGHT:** the number of the final block on the range;
@@ -70,6 +80,7 @@ The parameters needed are:
 It is similar to the get_block method. However, it responds with a list of more than one element.
 
 For the get_last_n_kernels, it is similar to the get_kernel method, but it responds with a list of the last n kernels starting from the current chain height. As it is also a POST method, it requires another JSON as input. Here is the JSON:
+
 ```json
 {
 	"jsonrpc": "2.0",
@@ -78,15 +89,20 @@ For the get_last_n_kernels, it is similar to the get_kernel method, but it respo
 	"id": 1
 }
 ```
+
 The parameter **N** is the number of kernels the user wants to list.
 
 ## Bugs fixed
 
-**CMake version:** there was a problem that when we tried to clone the epic-server from the Github repository, and apply all dependencies, the cmake version required didn’t allow the instillation to be succeeded.
+### CMake version
+
+There was a problem that when we tried to clone the epic-server from the Github repository, and apply all dependencies, the cmake version required didn’t allow the instillation to be succeeded.
 
 We fixed this problem by requesting to install version 3.18.4 or 3.19.3 of CMake.
 
-**Cucumber automated tests:** after applying the changes to this new version, some cucumber automated tests were broken. So basically, we adapted them to work with our current changes.
+### Cucumber automated tests
+
+After applying the changes to this new version, some cucumber automated tests were broken. So basically, we adapted them to work with our current changes.
 
 ## Full changelog
 - V3 custom config for testnets
