@@ -9,7 +9,7 @@
 
 # Epic Wallet - v3.2.2
 
-The epic-wallet is the application to store Epic coins and make transactions between Epic wallets. The current official epic-wallet version is v3.0.0. This release document specifies the improvements made for the application and defines a **new alpha** version as **v3.2.2~alpha-1**.
+The epic-wallet is the application to store Epic coins and make transactions between Epic wallets. The current official epic-wallet version is v3.0.0. This release document specifies the improvements made for the application and defines a **new alpha** version as **v3.2.2**.
 
 This document is structured into three sections: **Improvements**, **New Features**, and **Bugs Fixed**.
 
