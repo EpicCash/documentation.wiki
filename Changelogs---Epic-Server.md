@@ -1,3 +1,5 @@
+![epic-logo-changelogs](https://user-images.githubusercontent.com/68653689/214071773-2420e4f9-202d-4b88-b9eb-dc08fe6fdd41.png)
+
 # Epic Server - 3.0.0
 
 # Epic Server - 3.0.0
