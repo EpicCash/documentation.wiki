@@ -1,12 +1,3 @@
-# Epic Wallet - v3.0.0
-
-- Fix proof version and package url
-- Reusing the BlockFees structure from epic core
-- Update epic_util crate
-
-
-* * *
-
 # Epic Wallet - v3.2.2
 
 The epic-wallet is the application to store Epic coins and make transactions between Epic wallets. The current official epic-wallet version is v3.0.0. This release document specifies the improvements made for the application and defines a **new alpha** version as **v3.2.2**.
@@ -86,3 +77,10 @@ The bug was solved on the scan command implementation. Inside of it, there was a
 **Issue #26**: The reported [issue #26](https://github.com/EpicCash/epic-wallet/issues/26) was that details about old transactions are lost when using the **outputs** command.
 
 The bug was solved by adding the **\--show\_full\_history** argument to the **outputs** command.
+
+* * * 
+# Epic Wallet - v3.0.0
+
+- Fix proof version and package url
+- Reusing the BlockFees structure from epic core
+- Update epic_util crate
