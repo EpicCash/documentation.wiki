@@ -1,5 +1,3 @@
-![epic-logo-changelogs](https://user-images.githubusercontent.com/68653689/214071773-2420e4f9-202d-4b88-b9eb-dc08fe6fdd41.png)
-
 # Epic Wallet - v3.2.2
 
 The epic-wallet is the application to store Epic coins and make transactions between Epic wallets. The current official epic-wallet version is v3.0.0. This release document specifies the improvements made for the application and defines a **new alpha** version as **v3.2.2**.
