@@ -4,9 +4,6 @@
 - Reusing the BlockFees structure from epic core
 - Update epic_util crate
 
-# Epic-wallet - Release v3.2.2~alpha-1
-
-<https://brickabode-internal.atlassian.net/wiki/spaces/EC/pages/123928600/Epic-wallet+-+Release+v3.2.2~alpha-1>
 
 * * *
 
