@@ -41,5 +41,5 @@ Epic Cash - Wiki
 
 ### [Changelogs](https://github.com/EpicCash/documentation/wiki/Changelogs)
 
-- [Epic Server](https://github.com/EpicCash/documentation/wiki/Epic-Server)
-- [Epic Wallet](https://github.com/EpicCash/documentation/wiki/Epic-Wallet)
+- [Epic Server](https://github.com/EpicCash/documentation/wiki/Changelogs---Epic-Server)
+- [Epic Wallet](https://github.com/EpicCash/documentation/wiki/Changelogs---Epic-Wallet)
