@@ -36,3 +36,10 @@ Epic Cash - Wiki
 - [Guidelines and code style](https://github.com/EpicCash/documentation/wiki/Guidelines-and-code-style)
 - [Code reviews and audit](https://github.com/EpicCash/documentation/wiki/Code-reviews-and-audit)
 - [Code structure](https://github.com/EpicCash/documentation/wiki/Code-structure)
+
+---
+
+### [Changelogs](https://github.com/EpicCash/documentation/wiki/Changelogs)
+
+- [Epic Server](https://github.com/EpicCash/documentation/wiki/Epic-Server)
+- [Epic Wallet](https://github.com/EpicCash/documentation/wiki/Epic-Wallet)
