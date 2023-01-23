@@ -1,5 +1,7 @@
 # Epic Server - 3.0.0
 
+# Epic Server - 3.0.0
+
 - Non-interactive transactions (v1)
   - Send $EPIC just like any other coin!
   - This removes a point of friction for the exchanges.
