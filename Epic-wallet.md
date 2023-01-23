@@ -198,3 +198,29 @@ epic-wallet send -d “http://123.45.67.89:3415” 555.555
 ```
 
 If the recipient’s Epic Cash wallet is actively HTTP listening, the transaction should complete in under 10 seconds. If the recipient’s Epic Cash wallet is not listening, your wallet will attempt to send the transaction for up to ~one minute before timing out.
+
+# Outputs
+
+This will guide you on outputs visualization. The outputs are small monetary parts that are present inside the blocks, they give value to the transaction.
+
+## Viewing the Outputs
+
+To view all the outputs present in your wallet, just run the command:
+
+```
+epic-wallet outputs
+```
+If you use the wallet for some time, you will notice that some outputs can "disappear" and you can even reduce the number of outputs and increase the amount of coins you have.
+
+### Full History (from 3.2.2 forward)
+
+To check the outputs that have been overwritten by others you can run the same command with an extra flag, `-f` or `--show_full_history`:
+
+```
+epic-wallet outputs -f
+```
+Or:
+```
+epic-wallet outputs --show_full_history
+```
+
