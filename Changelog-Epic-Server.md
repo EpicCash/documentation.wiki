@@ -1,4 +1,4 @@
-# Epic 3.3.2
+# Epic - 3.3.2
 
 The epic-server is the application that connects with the EPIC’s network as a node. Through the epic-server, the users are able to synchronize with the blockchain, use an API to get some information about the blockchain or the entire network, connect epic-wallet to mine EPICs, and so on.
 
