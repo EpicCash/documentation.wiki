@@ -1,5 +1,3 @@
-Floonet configuration
-
 # Epic Server - Floonet Configuration
 
 ## Objective
@@ -10,13 +8,13 @@ This document aims to show you how to become a contributor in the testing area a
 
 Before starting the settings, we first need to have installed the most current version of Epic's code on GitHub. 
 
-To do this, just follow what is described in [README.md](https://github.com/EpicCash/epic/#readme) or in [build.md](https://github.com/EpicCash/epic/blob/master/doc/build.md).
+To do this, follow what is described in [Running the server](https://github.com/EpicCash/documentation/wiki/Running-the-server).
 
-Once you have all Node, Wallet and Miner services up and running, just follow this document to configure your environment to connect to the test environment.
+Once you have all Node, Wallet, and Miner services up and running, just follow this document to configure your environment to connect to the test environment.
 
 ## How to Access the Testnet
 
-After having to download the latest version of the Epic Server, Wallet, and Miner. You need following the steps:
+After downloading the latest version of the Epic Server, Wallet, and Miner. You need to follow the steps:
 
 ### Reset the Server Configuration
 
