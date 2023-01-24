@@ -22,7 +22,7 @@ Epic Cash - Wiki
 
 - [Epic wallet](https://github.com/EpicCash/documentation/wiki/Epic-wallet)
 - [Epic miner](https://github.com/EpicCash/documentation/wiki/Epic-miner)
-- [Floonet configuration)(https://github.com/EpicCash/documentation/wiki/Floonet-configuration)
+- [Floonet configuration](https://github.com/EpicCash/documentation/wiki/Floonet-configuration)
 
 #### Building the Projects
 
