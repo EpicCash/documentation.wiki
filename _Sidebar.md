@@ -1,4 +1,4 @@
-[[[https://epic.tech/img/epic-cash-logo.png|alt="EpicCash Logo"|width=210px]]](https://epic.tech/)
+![epic-cash-logo2](https://user-images.githubusercontent.com/68653689/214305713-86fec722-2b6b-4380-92e3-173b94cbe0a6.png)
 
 Epic Cash - Wiki
 =====================
