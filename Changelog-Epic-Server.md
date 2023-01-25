@@ -31,6 +31,10 @@ There is also the need for a testing wallet to simulate on usernet. The epic-wal
 
 As EPIC has a foundation wallet, there is the foundation.json file that stores the transaction to this specific wallet. When we updated epic-server from v2.17 to v3.0.0, there was a problem of using the correct foundation.json file. Many times we needed to change it manually. So, from now the correct file is used.
 
+### Deterministic builds
+
+New builds of the binaries are reproducible and have the same bit-by-bit equality between consequent builds.
+
 ## New features
 
 ### Algorithm arbitration policies
