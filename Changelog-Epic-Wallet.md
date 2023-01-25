@@ -46,6 +46,10 @@ epic-wallet receive -m file -i transaction.txt
 epic-wallet finalize -m file -i transaction.txt.response
 ```
 
+### Deterministic builds
+
+New builds of the binaries are reproducible and have the same bit-by-bit equality between consequent builds.
+
 ## New features
 
 ### Emoji
