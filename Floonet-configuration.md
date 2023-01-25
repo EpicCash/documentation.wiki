@@ -1,3 +1,19 @@
+# Table of contents
+
+- [Epic Server - Floonet Configuration](#epic-server---floonet-configuration)
+  * [Objective](#objective)
+  * [Requirements](#requirements)
+  * [How to Access the Testnet](#how-to-access-the-testnet)
+    + [Reset the Server Configuration](#reset-the-server-configuration)
+      - [Windows](#windows)
+      - [Linux](#linux)
+    + [First Run of Epic Server](#first-run-of-epic-server)
+      - [Windows](#windows-1)
+      - [Linux](#linux-1)
+  * [How to Start Mining on Testnet](#how-to-start-mining-on-testnet)
+    + [Windows](#windows-2)
+    + [Linux](#linux-2)
+
 # Epic Server - Floonet Configuration
 
 ## Objective
