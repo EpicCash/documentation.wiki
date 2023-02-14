@@ -73,7 +73,7 @@ txs          Display transaction information
 
 This will guide you on transaction operations.
 
-## Using Emojis (from 3.2.2 forward)
+## Using Emojis (from 3.3.2 forward)
 
 This will guide you through the use of transaction emojis to receive or send Epic Cash
 
