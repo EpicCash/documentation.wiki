@@ -93,7 +93,7 @@ epic-wallet info
 ```
 For Windows
 ```
-epic-wallet.exe -e listen
+epic-wallet.exe info
 ```
 
 You should see an output like this:
