@@ -73,6 +73,8 @@ sudo dpkg -i <your-epic-server.deb>
 
 # Running the Epic Server
 
+First, download the bootstrap file with latest chain_data from here https://bootstrap.epic.tech/bootstrap.zip and unzip into the .epic/main folder to create/replace the chain_data folder.
+
 After you finished the installation, you can run it by executing the following command in the terminal:
 
 For Linux
