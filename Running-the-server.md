@@ -91,7 +91,7 @@ By default the epic server will run in Text-User-Interface mode (TUI), and you s
 
 ![image](https://user-images.githubusercontent.com/68653689/207712551-f97aa7a2-f618-4826-935a-ee02c4c4d485.png)
 
-Quit the server then download the bootstrap file with latest chain_data from here https://bootstrap.epic.tech/bootstrap.zip and unzip into the .epic/main folder to create/replace the chain_data folder.
+Quit the server then download the bootstrap file with latest blockchain from here https://bootstrap.epic.tech/bootstrap.zip and place in the .epic/main folder then delete the chain_data folder and unzip to (re)create the chain_data folder.
 
 Restart the server and allow your Epic node to synchronize to the latest block, which will take a few minutes. “Header Chain Height” and “Chain Height” will match when fully synchronized.
 
