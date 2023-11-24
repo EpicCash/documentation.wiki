@@ -14,7 +14,7 @@ This section will explain how to build the Epic Cash projects and the requiremen
 # Requirements
 
 Linux has the following requirements:
-- rust 1.60
+- rust (Stable)
 - randomx
 - clang
 - ncurses and libs (ncurses, ncursesw5)
