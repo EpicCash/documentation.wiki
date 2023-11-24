@@ -12,7 +12,7 @@
 This section will explain how to build the Epic Cash projects on Windows and the necessary requirements.
 
 # Requirements
-- Rust - 1.60.0
+- rust (Stable)
 - Cmake, between 1.16 and 1.19
 - openssl
 - strawberryperl
