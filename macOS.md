@@ -14,7 +14,7 @@ This section will explain how to build the Epic Cash projects on macOS and the n
 
 # Requirements
 
-- Rust - 1.60.0
+- rust (Stable)
 - Xcode
 - Cmake, between 1.16 and 1.19
 
