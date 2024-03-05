@@ -90,7 +90,8 @@ target/release/<project-name>
 
 Modify cargo.toml in the core folder:
 
+```
 #randomx = { git = "https://github.com/EpicCash/randomx-rust.git", version = "0.1.1" }
-
 randomx = { git = "https://github.com/johanneshahn/randomx-rs.git" }
+```
 
