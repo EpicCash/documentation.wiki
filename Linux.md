@@ -85,3 +85,10 @@ A successful build should get the binary on:
 ```
 target/release/<project-name>
 ```
+
+# Build on aarch-64 (RasPi4 or clone)
+
+Modify cargo.toml in the core folder:
+#randomx = { git = "https://github.com/EpicCash/randomx-rust.git", version = "0.1.1" }
+randomx = { git = "https://github.com/johanneshahn/randomx-rs.git" }
+
