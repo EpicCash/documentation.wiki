@@ -30,7 +30,7 @@ You can easily install most of the requirements by using:
 sudo apt install build-essential cmake git libgit2-dev clang libncurses5-dev libncursesw5-dev zlib1g-dev pkg-config llvm
 ```
 
-## Installing randomx
+## Installing randomx (no longer needed for v4+)
 
 To install randomx, follow this steps:
 
