@@ -2,7 +2,7 @@
 
 - [Building the projects - Linux](#building-the-projects---linux)
 - [Requirements](#requirements)
-  * [Installing randomx](#installing-randomx)
+  * ~~[Installing randomx](#installing-randomx)~~
   * [Installing rust](#installing-rust)
 - [Building the binaries](#building-the-binaries)
   * [What was built](#what-was-built)
@@ -15,7 +15,7 @@ This section will explain how to build the Epic Cash projects and the requiremen
 
 Linux has the following requirements:
 - rust (Stable)
-- randomx
+- ~~randomx~~
 - clang
 - ncurses and libs (ncurses, ncursesw5)
 - zlib libs (zlib1g-dev or zlib-devel)
@@ -32,7 +32,7 @@ sudo apt install build-essential cmake git libgit2-dev clang libncurses5-dev lib
 
 ## Installing randomx (no longer needed for v4+)
 
-To install randomx, follow this steps:
+~~To install randomx, follow this steps:~~
 
 1. Download the latest version of the librandomx package [here](https://epic.tech/downloads/).
 2. In the terminal, navigate to the directory where you downloaded the .deb file and execute the following command changing the argument <your-librandomX.deb> to the name of your downloaded file:
