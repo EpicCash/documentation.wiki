@@ -59,16 +59,16 @@ sudo dpkg -i <your-librandomX.deb>
 
 ### Installing the epic server
 
-The best way to install the epic server on Linux is by using the deb installer. Although the binaries are also available on our download page.
-To install the deb, you can use this steps:
+~~The best way to install the epic server on Linux is by using the deb installer. Although the binaries are also available on our download page.
+To install the deb, you can use this steps:~~
 
 1. Download the latest version of the [epic package here](https://github.com/EpicCash/epic/releases/latest).
-- On Linux we can use the deb installer with name `epic-<version>-linux-deb.tar.gz`
+~~- On Linux we can use the deb installer with name `epic-<version>-linux-deb.tar.gz`
 2. Go to the downloaded file and unpack the tar file and install the binary with:
 ```bash 
 tar -xf epic-<version>-linux-deb.tar.gz
 cd epic
-sudo dpkg -i <your-epic-server.deb>
+sudo dpkg -i <your-epic-server.deb>~~
 ```
 
 # Running the Epic Server
