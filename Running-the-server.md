@@ -5,7 +5,7 @@
   * [Windows](#windows)
   * [Linux](#linux)
     + [Requirements](#requirements)
-    + [LibRandomX](#librandomx)
+    + ~~[LibRandomX](#librandomx)~~
     + [Installing the epic server](#installing-the-epic-server)
 - [Running the Epic Server](#running-the-epic-server)
 - [Addendum](#addendum)
@@ -46,9 +46,9 @@ You can run this command to install them:
 sudo apt install libncurses5 libncursesw5 zlib1g openssl
 ```
 
-### LibRandomX
+### ~~LibRandomX~~ (not needed for v4+)
 
-Before installing the epic server or other components (wallet, miner), we need to install the libRandomX dependency. The following steps explain how to install this dependency:
+~~Before installing the epic server or other components (wallet, miner), we need to install the libRandomX dependency. The following steps explain how to install this dependency:~~
 
 1. Download the latest version of the librandomx package [here](https://epic.tech/downloads/).
 2. In the terminal, navigate to the directory where you downloaded the .deb file and execute the following command changing the argument <your-librandomX.deb> to the name of your downloaded file:
